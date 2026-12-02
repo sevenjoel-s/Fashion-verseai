@@ -1,0 +1,6 @@
+{
+  "name": "Fashion Verse AI",
+  "description": "Turn Your Fashion Ideas into Complete Collections with AI — AI fashion design studio, technical patterns, seamless textiles, virtual try-on, lookbooks, and fashion marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

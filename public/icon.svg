@@ -1,0 +1,26 @@
+<svg width="512" height="512" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1B4B" />
+      <stop offset="100%" stop-color="#060D24" />
+    </linearGradient>
+    <linearGradient id="dressGrad" x1="16" y1="8" x2="48" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A2BE2" />
+      <stop offset="65%" stop-color="#4C1D95" />
+      <stop offset="100%" stop-color="#0B1B4B" />
+    </linearGradient>
+    <linearGradient id="goldRibbon" x1="8" y1="22" x2="54" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4B400" />
+      <stop offset="50%" stop-color="#FFD54F" />
+      <stop offset="100%" stop-color="#E69500" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#bgGrad)" />
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="none" stroke="#F4B400" stroke-opacity="0.35" stroke-width="1.5" />
+  <path d="M29 10H35L34 15H30L29 10Z" fill="#00D4FF" />
+  <path d="M25 18C27 16 37 16 39 18L42 29L50 51C42 54 22 54 14 51L22 29L25 18Z" fill="url(#dressGrad)" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.55" />
+  <path d="M12 24C10 34 24 38 42 42C51 44 50 51 42 54C49 48 45 43 32 39C18 35 12 30 12 24Z" fill="url(#goldRibbon)" />
+  <rect x="44" y="11" width="4" height="4" rx="0.8" fill="#8A2BE2" />
+  <rect x="50" y="15" width="4" height="4" rx="0.8" fill="#F4B400" />
+  <rect x="46" y="20" width="3.5" height="3.5" rx="0.8" fill="#00D4FF" />
+</svg>

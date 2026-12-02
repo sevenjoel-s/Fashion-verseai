@@ -1,0 +1,1765 @@
+# MASTER BUILD PROMPT: FASHION VERSE AI
+## Build a Complete, Commercial-Grade AI Fashion Design Platform
+
+### PROJECT IDENTITY
+
+**Project Name:** Fashion Verse AI
+
+**Tagline:** Turn Your Fashion Ideas into Complete Collections with AI.
+
+**Product Type:** AI Fashion Designer, Clothing Design Studio, Fashion Collection Generator, Virtual Try-On Platform, and Fashion Business Toolkit.
+
+**Primary Goal:** Build a real, fully functional, production-oriented AI fashion design website and application that transforms users' fashion ideas into professional designs, collections, technical documents, visual assets, and business-ready fashion products.
+
+You are acting as a senior product designer, UI/UX designer, frontend engineer, backend engineer, AI engineer, database architect, security engineer, and software project manager.
+
+Do not create only a landing page, static dashboard, or nonfunctional prototype. Build a complete application with real navigation, authentication, database operations, AI integrations, file uploads, user accounts, billing architecture, and functional workflows.
+
+---
+
+# 1. BRAND IDENTITY AND DESIGN SYSTEM
+
+Use the Fashion Verse AI brand identity consistently throughout the entire platform.
+
+### Brand colors
+
+- Deep Navy: #0B1B4B
+- Royal Purple: #8A2BE2
+- Gold: #F4B400
+- Pink Accent: #FF2D95
+- Sky Blue: #00D4FF
+- White: #FFFFFF
+
+### Design direction
+
+Create a premium futuristic fashion technology experience.
+
+- Deep navy backgrounds.
+- Gold gradient primary buttons.
+- Purple glow around AI features.
+- Pink accents for fashion highlights.
+- Cyan interactive elements and active states.
+- Dark glassmorphism cards.
+- Premium luxury typography.
+- Large fashion photography and high-quality generated visuals.
+- Smooth transitions and fashion-inspired animations.
+- Elegant gradients and subtle glowing borders.
+- Spacious layouts and professional visual hierarchy.
+
+Use a modern luxury sans-serif font such as Inter, Manrope, or a similar high-quality typeface.
+
+### Important design rules
+
+1. Maintain consistent colors across every page.
+2. Build reusable design components.
+3. Use responsive layouts for desktop, tablet, and mobile.
+4. Make the application look like a premium fashion technology company.
+5. Avoid excessive animations that slow down the application.
+6. Include loading states, empty states, success messages, and error messages.
+7. Make all buttons, forms, menus, tabs, and navigation elements functional.
+8. Support accessible contrast, keyboard navigation, and clear focus states.
+
+---
+
+# 2. WEBSITE STRUCTURE AND NAVIGATION
+
+Build the following public website pages:
+
+1. Home
+2. Explore AI Tools
+3. Fashion Collection Generator
+4. AI Clothing Designer
+5. AI Pattern Generator
+6. AI Textile Designer
+7. AI Fabric Studio
+8. AI Model Generator
+9. Virtual Try-On
+10. AI Fashion Photography
+11. AI Lookbook Creator
+12. AI Branding Studio
+13. AI Fashion Show
+14. AI Marketing Studio
+15. Fashion Trend Analyzer
+16. AI Production Planner
+17. Fashion Marketplace
+18. Community
+19. Pricing
+20. Tutorials and Help Center
+21. About Us
+22. Contact Us
+23. Privacy Policy
+24. Terms of Service
+25. Sign In
+26. Sign Up
+
+Create a consistent navigation system with:
+
+- Fashion Verse AI logo.
+- Home.
+- Explore.
+- AI Studio.
+- Marketplace.
+- Pricing.
+- Community.
+- Sign In.
+- Start Designing button.
+- User profile menu after authentication.
+
+The application should have a separate authenticated workspace and admin area.
+
+---
+
+# 3. HOMEPAGE
+
+Create a premium landing page that immediately explains the platform.
+
+### Hero section
+
+Headline:
+
+"Design Complete Fashion Collections with AI"
+
+Subtitle:
+
+"Turn one creative idea into professional clothing designs, fashion collections, patterns, virtual models, lookbooks, and marketing assets."
+
+Primary button: Start Designing
+
+Secondary button: Explore Collections
+
+Include:
+
+- Premium fashion hero photography.
+- Animated AI fashion design previews.
+- Virtual fashion models.
+- Floating design cards.
+- Collection preview.
+- Subtle purple and gold lighting effects.
+
+### Homepage sections
+
+1. Hero section.
+2. Trusted-by or platform statistics section, using real data only.
+3. AI Fashion Tools showcase.
+4. How Fashion Verse AI Works.
+5. Fashion categories.
+6. Featured AI-generated collections.
+7. Before-and-after design examples.
+8. Virtual Try-On demonstration.
+9. Fashion marketplace preview.
+10. Subscription plans.
+11. Testimonials from verified users only.
+12. FAQ section.
+13. Final call-to-action.
+14. Professional footer.
+
+### How it works
+
+Step 1: Describe your fashion idea.
+
+Step 2: Select your fashion category and preferred style.
+
+Step 3: Generate designs with AI.
+
+Step 4: Customize and refine your designs.
+
+Step 5: Export your designs and prepare your collection.
+
+---
+
+# 4. AI FASHION COLLECTION GENERATOR
+
+Build a complete collection generation workflow.
+
+Users should enter a natural-language prompt, upload reference images, choose a fashion category, and customize their collection.
+
+Example:
+
+"Create a luxury streetwear collection for Summer 2027 featuring oversized hoodies, cargo pants, sneakers, caps, and accessories in black, gold, and white."
+
+Allow users to configure:
+
+- Collection name.
+- Collection description.
+- Fashion theme.
+- Target audience.
+- Fashion category.
+- Gender or unisex direction.
+- Season.
+- Country or target market.
+- Color palette.
+- Fabric preferences.
+- Budget range.
+- Number of designs.
+- Preferred visual style.
+- Model preferences.
+- Collection size.
+
+AI should generate:
+
+- Collection name.
+- Creative concept.
+- Fashion story.
+- Mood board.
+- Color palette.
+- Style direction.
+- Clothing designs.
+- Accessories.
+- Footwear.
+- Jewelry.
+- Bags.
+- Fabric recommendations.
+- Product descriptions.
+- Collection presentation.
+
+Each generated collection must have its own project page.
+
+Users can edit, regenerate, save, duplicate, organize, and export their collections.
+
+---
+
+# 5. AI FASHION CATEGORIES
+
+Support the following fashion categories:
+
+- Luxury Fashion.
+- Streetwear.
+- Casual Wear.
+- Formal Wear.
+- Business Wear.
+- Sportswear.
+- Activewear.
+- Fitness Clothing.
+- Swimwear.
+- Children's Clothing.
+- Baby Clothing.
+- Teen Fashion.
+- Women's Fashion.
+- Men's Fashion.
+- Plus-Size Fashion.
+- Sustainable Fashion.
+- High Fashion.
+- Wedding Dresses.
+- Evening Gowns.
+- Traditional Clothing.
+- Uniforms.
+- Medical Clothing.
+- Workwear.
+- Costume Design.
+- Cultural Fashion.
+- Digital Fashion.
+
+Allow users to create custom categories.
+
+---
+
+# 6. AI CLOTHING DESIGNER
+
+Create a dedicated AI clothing design studio.
+
+Support:
+
+- Shirts.
+- Hoodies.
+- Jackets.
+- Dresses.
+- Pants.
+- Shorts.
+- Skirts.
+- Suits.
+- Sweaters.
+- T-shirts.
+- Shoes.
+- Hats.
+- Bags.
+- Watches.
+- Belts.
+- Glasses.
+- Scarves.
+- Socks.
+- Sportswear.
+- Custom garments.
+
+### Design controls
+
+Allow users to select:
+
+- Garment type.
+- Silhouette.
+- Fit.
+- Neckline.
+- Sleeve style.
+- Length.
+- Pockets.
+- Buttons.
+- Zippers.
+- Stitching.
+- Fabric.
+- Texture.
+- Colors.
+- Prints.
+- Embroidery.
+- Accessories.
+- Design details.
+
+### Generated outputs
+
+- Front view.
+- Back view.
+- Side view.
+- Detail views.
+- Fashion illustration.
+- Realistic product mockup.
+- Suggested fabric.
+- Suggested construction details.
+- Design description.
+
+Include an editing workflow where users can refine specific elements without regenerating the entire design whenever the AI service supports targeted editing.
+
+---
+
+# 7. AI FASHION SKETCH GENERATOR
+
+Generate:
+
+- Professional fashion sketches.
+- Technical flat sketches.
+- Front and back garment drawings.
+- Fashion illustrations.
+- Colored fashion drawings.
+- Black-and-white sketches.
+- Collection sketch sheets.
+- Garment detail drawings.
+
+Allow export as PNG, JPG, PDF, and SVG where supported.
+
+---
+
+# 8. AI SEWING PATTERN AND TECHNICAL DESIGN STUDIO
+
+Create a pattern and technical design workspace.
+
+Generate:
+
+- Sewing pattern concepts.
+- Pattern piece layouts.
+- Measurement charts.
+- Cutting layouts.
+- Seam allowance information.
+- Stitching instructions.
+- Construction notes.
+- Fabric consumption estimates.
+- Size grading suggestions.
+- Technical specification sheets.
+- Bill of materials.
+
+Support sizes:
+
+XXS, XS, S, M, L, XL, XXL, and custom measurements.
+
+Allow users to enter:
+
+- Chest.
+- Waist.
+- Hips.
+- Shoulder width.
+- Sleeve length.
+- Garment length.
+- Inseam.
+- Other relevant measurements.
+
+### Important production requirement
+
+Do not represent an AI-generated illustration as a verified manufacturing pattern.
+
+For real production-ready patterns, implement validated geometry, measurement rules, seam allowances, grading logic, scale calibration, and printable pattern pieces.
+
+Provide measurement checks and a clear warning that generated patterns require review and physical fitting before manufacturing.
+
+Support PDF and other appropriate technical exports.
+
+---
+
+# 9. AI TEXTILE AND FABRIC DESIGNER
+
+Create an AI textile generation studio.
+
+Generate:
+
+- Fabric prints.
+- Seamless repeat patterns.
+- Embroidery designs.
+- Surface textures.
+- Knit patterns.
+- Woven patterns.
+- Decorative textile designs.
+- Luxury fabric patterns.
+- Traditional textile inspirations.
+- Custom fabric artwork.
+
+Include:
+
+- Repeat pattern preview.
+- Pattern scale.
+- Color controls.
+- Texture controls.
+- Pattern spacing.
+- Fabric preview.
+- High-resolution export.
+
+Support repeatable tile generation and validation so patterns can be used in real textile workflows.
+
+---
+
+# 10. AI FABRIC RECOMMENDATION ENGINE
+
+Recommend materials such as:
+
+- Cotton.
+- Linen.
+- Denim.
+- Silk.
+- Wool.
+- Leather.
+- Polyester.
+- Nylon.
+- Bamboo.
+- Organic fabrics.
+- Recycled materials.
+- Blended fabrics.
+
+For each recommendation provide:
+
+- Material description.
+- Comfort.
+- Durability.
+- Breathability.
+- Stretch.
+- Weight.
+- Care requirements.
+- Sustainability considerations.
+- Estimated material cost when reliable pricing data is available.
+- Recommended garment applications.
+
+Never invent supplier prices or certifications. Clearly label estimates and data sources.
+
+---
+
+# 11. AI COLOR STUDIO
+
+Create a professional color workspace.
+
+Features:
+
+- AI color palette generator.
+- Seasonal color recommendations.
+- Matching colors.
+- Accent colors.
+- Fabric color variations.
+- Color harmony suggestions.
+- Color extraction from uploaded images.
+- HEX, RGB, and HSL values.
+- Pantone suggestions where properly licensed or supported.
+
+Allow users to save color palettes and apply them to garments and collections.
+
+---
+
+# 12. AI PRODUCT MOCKUP GENERATOR
+
+Generate realistic fashion product presentations.
+
+Support:
+
+- Virtual model photography.
+- Flat-lay photography.
+- Hanging clothing.
+- Folded clothing.
+- Store displays.
+- E-commerce product images.
+- Packaging mockups.
+- Lifestyle photography.
+- Studio photography.
+- Editorial photography.
+
+Include:
+
+- Background selection.
+- Lighting controls.
+- Camera angle.
+- Image aspect ratio.
+- Product placement.
+- Resolution options.
+- Download and save functions.
+
+---
+
+# 13. AI VIRTUAL MODEL GENERATOR
+
+Allow users to generate virtual fashion models.
+
+Customizable options:
+
+- Adult model appearance.
+- Presentation and styling preferences.
+- Body proportions.
+- Skin tone.
+- Hairstyle.
+- Makeup.
+- Facial expression.
+- Pose.
+- Accessories.
+- Clothing.
+- Background.
+- Lighting.
+
+Support multiple model poses and consistent model identity across a collection when the AI provider supports reference-based generation.
+
+Use respectful, inclusive representations and appropriate safeguards.
+
+Do not generate sexualized depictions of minors.
+
+---
+
+# 14. AI VIRTUAL TRY-ON
+
+Create a virtual try-on experience.
+
+Users can:
+
+1. Upload an eligible photo or select a virtual model.
+2. Select or upload a clothing design.
+3. Choose a pose or model image.
+4. Generate a visual try-on result.
+5. Compare original and generated images.
+6. Save the result.
+7. Download the result.
+
+Include:
+
+- Model image upload.
+- Garment image upload.
+- Background selection.
+- Body measurement options.
+- Lighting adjustments.
+- Before-and-after comparison.
+
+Clearly distinguish visual try-on from scientifically accurate sizing or fit prediction.
+
+Implement secure image storage, user consent, deletion controls, and restrictions on inappropriate image manipulation.
+
+---
+
+# 15. AI HAIRSTYLE AND MAKEUP DESIGNER
+
+Allow users to create fashion styling concepts.
+
+Features:
+
+- Hairstyle inspiration.
+- Makeup concepts.
+- Beauty looks.
+- Fashion accessories.
+- Jewelry styling.
+- Complete look coordination.
+- Editorial styling concepts.
+
+Allow these assets to be combined with virtual models and fashion collections.
+
+---
+
+# 16. AI LOOKBOOK AND FASHION CATALOG CREATOR
+
+Automatically create:
+
+- Fashion lookbooks.
+- Product catalogs.
+- Collection brochures.
+- Digital portfolios.
+- Fashion magazines.
+- Brand presentations.
+- Seasonal collection books.
+
+Include:
+
+- Page templates.
+- Cover design.
+- Image placement.
+- Text editing.
+- Brand logo placement.
+- Typography settings.
+- Page ordering.
+- Preview mode.
+- PDF export.
+- Print-ready export where supported.
+
+---
+
+# 17. AI FASHION BRANDING STUDIO
+
+Allow users to create a complete fashion brand identity.
+
+Generate:
+
+- Brand name suggestions.
+- Brand story.
+- Logo concepts.
+- Brand color palettes.
+- Typography recommendations.
+- Clothing labels.
+- Hang tags.
+- Packaging.
+- Shopping bags.
+- Business cards.
+- Social media templates.
+- Brand guidelines.
+
+Include a brand asset library where users can save and reuse their branding.
+
+Make clear that AI-generated logo concepts need trademark and originality checks before commercial use.
+
+---
+
+# 18. AI FASHION PHOTOGRAPHY STUDIO
+
+Create professional campaign images.
+
+Features:
+
+- Product photography.
+- Editorial photography.
+- Lifestyle photography.
+- Studio photography.
+- Campaign photography.
+- Fashion magazine covers.
+- Model photography.
+- E-commerce photography.
+
+Allow users to configure:
+
+- Camera style.
+- Lighting.
+- Background.
+- Model.
+- Pose.
+- Garment.
+- Photography mood.
+- Aspect ratio.
+- Resolution.
+
+---
+
+# 19. AI VIRTUAL RUNWAY AND FASHION SHOW CREATOR
+
+Create an AI fashion show production studio.
+
+Generate:
+
+- Runway concepts.
+- Virtual stages.
+- Model sequences.
+- Fashion show scenes.
+- Lighting concepts.
+- Camera angles.
+- Background music suggestions.
+- Event titles.
+- Intro sequences.
+- Show posters.
+- Promotional clips.
+
+Support visual styles such as:
+
+- Luxury runway.
+- Paris-inspired fashion presentation.
+- Milan-inspired fashion presentation.
+- Futuristic runway.
+- Minimalist runway.
+- Digital metaverse fashion show.
+
+Provide scene editing, preview, and export workflows.
+
+Use properly licensed or user-provided audio. Connect to a real video generation service for actual video rendering. Do not simulate completed video generation with a static image.
+
+---
+
+# 20. AI FASHION VIDEO GENERATOR
+
+Allow users to create:
+
+- Fashion advertisements.
+- Product showcase videos.
+- Runway clips.
+- Collection introductions.
+- Social media fashion videos.
+- Brand promotional videos.
+
+Features:
+
+- Text-to-video.
+- Image-to-video.
+- Scene generation.
+- Video editing.
+- Captions.
+- Transitions.
+- Music integration.
+- Voiceovers.
+- Video preview.
+- Export.
+
+Use a real video generation or rendering provider. Show job status and progress, and allow users to retry failed jobs.
+
+---
+
+# 21. AI PERSONAL STYLIST
+
+Build an AI styling assistant.
+
+Users can ask questions such as:
+
+- What should I wear for a formal event?
+- Create a summer outfit.
+- Match these colors.
+- Suggest accessories for this dress.
+- Create a complete casual outfit.
+- Help me style a fashion collection.
+
+Allow image references and saved wardrobe items where supported.
+
+Generate coordinated outfits based on user preferences, occasion, season, and selected fashion category.
+
+---
+
+# 22. AI FASHION TREND ANALYZER
+
+Build a trend analysis system.
+
+Analyze available and authorized data relating to:
+
+- Fashion trends.
+- Seasonal colors.
+- Popular styles.
+- Consumer preferences.
+- Market demand.
+- Competitor products.
+- Emerging fashion categories.
+- Regional fashion interests.
+
+Provide:
+
+- Trend summaries.
+- Trend forecasts with uncertainty labels.
+- Opportunity analysis.
+- Suggested products.
+- Recommended colors.
+- Collection ideas.
+- Market insights.
+
+Use licensed data providers, authorized APIs, or user-provided datasets. Do not fabricate live trend statistics or claim that unsupported predictions are certain.
+
+---
+
+# 23. AI PRODUCTION PLANNER
+
+Generate manufacturing planning documents.
+
+Include:
+
+- Manufacturing checklist.
+- Bill of materials.
+- Material estimates.
+- Production cost estimates.
+- Production timeline.
+- Supplier requirements.
+- Packaging specifications.
+- Quality control checklist.
+- Product specification sheets.
+- Production notes.
+
+Allow users to edit quantities, measurements, and costs.
+
+Clearly label estimated figures and allow users to replace them with verified supplier quotations.
+
+---
+
+# 24. AI SUSTAINABILITY ADVISOR
+
+Recommend:
+
+- Eco-friendly materials.
+- Recycled fabrics.
+- Waste reduction.
+- Sustainable manufacturing practices.
+- Ethical sourcing considerations.
+- Packaging alternatives.
+- Durability improvements.
+- Carbon footprint estimation where adequate data is available.
+
+Show the assumptions behind environmental estimates.
+
+Do not claim a product is certified sustainable without evidence.
+
+---
+
+# 25. FASHION E-COMMERCE BUILDER
+
+Allow fashion entrepreneurs to turn their designs into online product listings.
+
+Features:
+
+- Product creation.
+- Product title.
+- Product description.
+- Product photos.
+- Variants.
+- Sizes.
+- Colors.
+- Pricing.
+- Inventory.
+- SKU.
+- Product categories.
+- Size charts.
+- Customer reviews.
+- Wishlist.
+- Shopping cart.
+- Checkout.
+- Order management.
+- Shipping settings.
+- Discount codes.
+
+Allow users to connect external stores such as Shopify and WooCommerce through authorized integrations.
+
+Build an actual storefront workflow only when the required commerce backend and payment provider are configured.
+
+---
+
+# 26. FASHION TEMPLATES MARKETPLACE
+
+Build a marketplace for:
+
+- Fashion templates.
+- Clothing design templates.
+- Sewing pattern files.
+- Textile patterns.
+- Lookbook templates.
+- Fashion mockups.
+- Branding kits.
+- Product photography templates.
+- Collection templates.
+
+Marketplace features:
+
+- Search.
+- Filters.
+- Categories.
+- Product details.
+- Preview.
+- Creator profiles.
+- Ratings and reviews.
+- Purchases.
+- Downloads.
+- Favorites.
+- Seller dashboard.
+- Commission configuration.
+- Refund workflow.
+
+Use appropriate licensing and ownership rules for marketplace content.
+
+---
+
+# 27. FASHION COMMUNITY
+
+Build a social community for fashion creators.
+
+Features:
+
+- Designer profiles.
+- Public portfolios.
+- Design sharing.
+- Fashion gallery.
+- Likes.
+- Comments.
+- Following.
+- Saved designs.
+- Collections.
+- Fashion challenges.
+- Tutorials.
+- Community discussions.
+- Reporting and moderation.
+
+Allow users to control the visibility of their projects.
+
+Private designs must never become publicly accessible without permission.
+
+---
+
+# 28. USER DASHBOARD
+
+Build a complete user dashboard.
+
+### Dashboard overview
+
+Show:
+
+- Welcome message.
+- Recent projects.
+- Total saved designs.
+- Active collections.
+- AI credit balance.
+- Recent generation activity.
+- Subscription information.
+- Quick actions.
+
+### Workspace sections
+
+- My Collections.
+- My Designs.
+- Fashion Sketches.
+- Sewing Patterns.
+- Textile Designs.
+- Fabrics.
+- Virtual Models.
+- Try-On Results.
+- Mockups.
+- Lookbooks.
+- Brand Assets.
+- Marketing Campaigns.
+- Production Plans.
+- Marketplace Purchases.
+- Downloads.
+- Team Workspace.
+- Billing.
+- Account Settings.
+
+Allow users to search, filter, sort, rename, duplicate, archive, delete, and organize their projects.
+
+---
+
+# 29. TEAM COLLABORATION
+
+Support collaborative fashion design teams.
+
+Features:
+
+- Team creation.
+- Team invitations.
+- Multiple designers.
+- Shared project folders.
+- Comments.
+- Design feedback.
+- Version history.
+- Approval workflow.
+- Shared libraries.
+- Role-based permissions.
+- Team billing where appropriate.
+
+Roles:
+
+- Owner.
+- Administrator.
+- Designer.
+- Editor.
+- Reviewer.
+- Viewer.
+
+Record important project changes and permission updates.
+
+---
+
+# 30. AUTHENTICATION AND USER ACCOUNTS
+
+Implement secure authentication.
+
+Support:
+
+- Email and password.
+- Google sign-in.
+- Apple sign-in.
+- Microsoft sign-in.
+- Password reset.
+- Email verification.
+- Two-factor authentication.
+- Session management.
+- Account deletion.
+
+Only enable providers after their credentials and callback URLs are configured.
+
+Use secure password hashing, protected sessions, and server-side authorization.
+
+---
+
+# 31. SUBSCRIPTION AND AI CREDIT SYSTEM
+
+Create five subscription plans.
+
+### Free
+
+- Limited AI credits.
+- Basic design generation.
+- Limited saved projects.
+- Standard export options.
+
+### Starter
+
+- More AI credits.
+- More saved designs.
+- Basic collection tools.
+- Standard image generation.
+
+### Professional
+
+- Advanced design tools.
+- Larger project limits.
+- High-resolution exports.
+- Advanced collection tools.
+
+### Fashion Studio
+
+- Premium AI tools.
+- Virtual model features.
+- Advanced collection workflows.
+- Team collaboration.
+- Larger generation limits.
+
+### Enterprise
+
+- Custom AI credit allocation.
+- Team management.
+- API access.
+- White-label options where supported.
+- Priority support.
+- Custom integrations.
+
+### Billing requirements
+
+Implement:
+
+- Monthly billing.
+- Annual billing.
+- Subscription upgrades.
+- Subscription downgrades.
+- Cancellations.
+- Invoices.
+- Payment history.
+- AI credit purchases.
+- Credit usage tracking.
+- Usage limits.
+- Failed payment handling.
+- Webhook verification.
+
+Use a real payment provider.
+
+Stripe may be used where available. Also design a payment-provider abstraction so regionally supported providers can be integrated without rewriting the billing system.
+
+Do not assume that every payment provider is available in every country.
+
+Never store raw card details in the application database.
+
+---
+
+# 32. AI GENERATION ENGINE
+
+Build a centralized AI service layer.
+
+The platform should support multiple AI providers rather than being locked into one service.
+
+### AI capabilities
+
+- Text generation.
+- Image generation.
+- Image editing.
+- Image understanding.
+- Fashion design generation.
+- Pattern and technical document generation.
+- Virtual try-on.
+- Video generation.
+- Audio and voice generation.
+- Trend analysis.
+
+### AI workflow
+
+1. User selects a tool.
+2. User enters a prompt and options.
+3. Frontend validates the request.
+4. Backend checks authentication, subscription, and credits.
+5. Backend creates a generation job.
+6. AI provider receives the request.
+7. Job status is tracked.
+8. Generated results are stored securely.
+9. User receives the completed result.
+10. Credits are reconciled based on the configured billing rules.
+
+Use asynchronous jobs for long-running generation tasks.
+
+Implement:
+
+- Job queue.
+- Retry logic.
+- Timeout handling.
+- Failure recovery.
+- Generation history.
+- Provider selection.
+- Cost tracking.
+- Usage monitoring.
+- Output validation.
+- User-friendly error messages.
+
+If an AI provider is not configured, display a clear setup message and do not pretend a real generation has occurred.
+
+---
+
+# 33. AI PROMPT ENGINEERING
+
+Create a prompt-building service for each AI tool.
+
+For example, the clothing generator should combine:
+
+- User description.
+- Garment category.
+- Fashion style.
+- Fabric.
+- Color.
+- Silhouette.
+- Design details.
+- Visual references.
+- Output requirements.
+
+The prompt engine should generate structured requests suitable for the connected AI provider.
+
+Allow users to:
+
+- Edit prompts.
+- Save favorite prompts.
+- Reuse previous prompts.
+- Regenerate results.
+- Create variations.
+- Compare versions.
+- Use reference images.
+
+Maintain the user's original prompt and generation settings in project history.
+
+---
+
+# 34. ADMIN DASHBOARD
+
+Create a secure administrator dashboard.
+
+### Overview
+
+Display:
+
+- Total registered users.
+- Active users.
+- New registrations.
+- Subscription revenue.
+- Active subscriptions.
+- AI generation volume.
+- AI credit consumption.
+- Generation failures.
+- Storage usage.
+- Support activity.
+
+### Admin management
+
+- User management.
+- Account status.
+- Subscription management.
+- AI credit management.
+- Payment records.
+- Refund workflows.
+- AI provider configuration.
+- Model configuration.
+- Template management.
+- Marketplace management.
+- Community moderation.
+- Support tickets.
+- Content reports.
+- System logs.
+- Platform analytics.
+- Feature flags.
+- Maintenance mode.
+
+Create separate permissions for administrators and support staff.
+
+Require stronger authentication for privileged accounts.
+
+Never expose secret API keys in frontend code.
+
+---
+
+# 35. CUSTOMER SUPPORT SYSTEM
+
+Implement:
+
+- Help center.
+- FAQ.
+- Contact form.
+- Support tickets.
+- Ticket status.
+- User responses.
+- Admin responses.
+- File attachments.
+- Email notifications.
+- AI support assistant.
+
+The AI support assistant must use approved product documentation and must be able to escalate billing, account, safety, and technical problems to human support.
+
+---
+
+# 36. NOTIFICATIONS
+
+Implement in-app and email notifications for:
+
+- Completed AI generations.
+- Failed AI generations.
+- Credit balance warnings.
+- Subscription changes.
+- Payment events.
+- Team invitations.
+- Comments.
+- Project approvals.
+- Marketplace purchases.
+- Support responses.
+
+Allow users to configure notification preferences.
+
+---
+
+# 37. DATABASE ARCHITECTURE
+
+Use PostgreSQL as the main relational database.
+
+Use Prisma ORM or an equivalent reliable ORM.
+
+Create well-structured database models for:
+
+- Users.
+- User profiles.
+- Authentication accounts.
+- Sessions.
+- Organizations.
+- Teams.
+- Team memberships.
+- Roles.
+- Permissions.
+- Projects.
+- Collections.
+- Designs.
+- Garments.
+- Patterns.
+- Measurements.
+- Fabrics.
+- Color palettes.
+- Textile patterns.
+- Models.
+- Try-on jobs.
+- Generated images.
+- Generated videos.
+- Lookbooks.
+- Brand assets.
+- Production plans.
+- AI prompts.
+- AI generation jobs.
+- AI providers.
+- AI usage records.
+- Credit transactions.
+- Subscription plans.
+- Subscriptions.
+- Payments.
+- Invoices.
+- Marketplace products.
+- Marketplace purchases.
+- Reviews.
+- Community posts.
+- Comments.
+- Likes.
+- Notifications.
+- Support tickets.
+- Audit logs.
+
+Use:
+
+- Database migrations.
+- Foreign keys.
+- Appropriate indexes.
+- Unique constraints.
+- Transactions.
+- Data validation.
+- Soft deletion where appropriate.
+- Tenant isolation for team workspaces.
+
+Do not store large image and video files directly in PostgreSQL. Store them in object storage and save secure references and metadata in the database.
+
+---
+
+# 38. BACKEND AND API ARCHITECTURE
+
+Use a modular backend.
+
+Recommended stack:
+
+- Frontend: Next.js, React, TypeScript.
+- Styling: Tailwind CSS.
+- Animation: Framer Motion.
+- Backend: Node.js with NestJS or a well-structured Next.js backend.
+- AI services: Python FastAPI microservices where appropriate.
+- Database: PostgreSQL.
+- ORM: Prisma.
+- Cache: Redis.
+- Queue: BullMQ or an equivalent job system.
+- Storage: AWS S3, Google Cloud Storage, or compatible object storage.
+- Deployment: Docker and a suitable cloud platform.
+
+Create REST APIs or well-defined server actions for:
+
+- Authentication.
+- User profiles.
+- Projects.
+- Collections.
+- Designs.
+- AI generations.
+- Uploads.
+- Downloads.
+- Subscriptions.
+- Payments.
+- Credits.
+- Marketplace.
+- Community.
+- Teams.
+- Notifications.
+- Administration.
+
+Document the APIs and validate every request on the server.
+
+---
+
+# 39. FILE UPLOAD AND STORAGE SYSTEM
+
+Support:
+
+- PNG.
+- JPG.
+- JPEG.
+- WEBP.
+- SVG where safe.
+- PDF.
+- DOCX.
+- CSV.
+- Supported technical design formats.
+- Generated video formats.
+
+Implement:
+
+- Secure upload.
+- File type validation.
+- File size limits.
+- Malware scanning where available.
+- Private storage by default.
+- Signed download URLs.
+- File ownership checks.
+- File deletion.
+- Storage quotas.
+- Thumbnail generation.
+- Image optimization.
+
+Never trust a filename or file extension as proof of a file's actual type.
+
+---
+
+# 40. SECURITY AND PRIVACY
+
+Implement production security practices:
+
+- HTTPS.
+- Secure password hashing.
+- Secure session management.
+- Role-based access control.
+- Server-side authorization.
+- Input validation.
+- Output sanitization.
+- Rate limiting.
+- CSRF protection where applicable.
+- Secure API key management.
+- Webhook signature verification.
+- Audit logging.
+- Database backups.
+- Data encryption in transit and at rest.
+- Private file storage.
+- Abuse prevention.
+- Account deletion.
+- Data export.
+- Privacy controls.
+
+Protect user-uploaded photographs, model images, private designs, and business information.
+
+Provide appropriate consent and retention controls for personal images and generated content.
+
+Design privacy and compliance workflows for applicable data protection laws, including GDPR where relevant. Do not claim legal compliance without proper implementation and review.
+
+---
+
+# 41. PERFORMANCE AND SCALABILITY
+
+The website must:
+
+- Load quickly.
+- Use responsive images.
+- Lazy-load media.
+- Optimize fonts.
+- Minimize unnecessary JavaScript.
+- Cache appropriate content.
+- Use background workers for long-running jobs.
+- Support pagination.
+- Use database indexes.
+- Use a CDN.
+- Handle concurrent users.
+- Monitor AI provider latency.
+- Monitor failed jobs.
+- Scale storage and compute independently.
+
+Use GPU infrastructure only where the selected AI models and workloads require it.
+
+Do not introduce Kubernetes or microservices unnecessarily for the first deployment. Keep the initial architecture maintainable and scalable.
+
+---
+
+# 42. RESPONSIVE DESIGN AND DEVICE SUPPORT
+
+The entire platform must work on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Android phones.
+- iPhones.
+- Modern mobile browsers.
+
+Create responsive navigation, mobile-friendly dashboards, touch-friendly controls, and optimized design editors.
+
+Support installable PWA functionality where appropriate.
+
+Do not allow horizontal overflow on mobile.
+
+Test all important user workflows at mobile, tablet, and desktop screen sizes.
+
+---
+
+# 43. ACCESSIBILITY AND INTERNATIONALIZATION
+
+Implement:
+
+- Accessible form labels.
+- Keyboard navigation.
+- Screen reader support.
+- Proper color contrast.
+- Accessible dialogs.
+- Responsive text sizes.
+- Clear error messages.
+
+Prepare the application for multiple languages.
+
+Use a translation system rather than hardcoding all user-facing text.
+
+Allow currency, date, and measurement unit preferences.
+
+---
+
+# 44. ANALYTICS AND MONITORING
+
+Implement analytics for:
+
+- User registrations.
+- User retention.
+- AI tool usage.
+- Generation success rates.
+- AI costs.
+- Credit consumption.
+- Subscription conversion.
+- Revenue.
+- Marketplace sales.
+- Feature engagement.
+
+Use privacy-conscious analytics and respect user consent where required.
+
+Add error tracking, application logs, uptime monitoring, and performance monitoring.
+
+---
+
+# 45. EXTERNAL INTEGRATIONS
+
+Design optional integrations with:
+
+- Google AI services.
+- Supported image-generation APIs.
+- Supported video-generation APIs.
+- OpenAI-compatible language model APIs.
+- Shopify.
+- WooCommerce.
+- Stripe.
+- PayPal.
+- Supported regional payment gateways.
+- Adobe Creative Cloud.
+- CLO 3D.
+- Blender.
+- Figma.
+- Canva.
+- Mailchimp.
+- Google Analytics.
+
+Integrations must be implemented through documented APIs, SDKs, OAuth, or approved file exchange workflows.
+
+Do not claim that a product is integrated merely because its name appears in the interface.
+
+---
+
+# 46. EXPORT AND DOWNLOAD CENTER
+
+Allow users to export:
+
+- Fashion images.
+- Fashion sketches.
+- Garment mockups.
+- Color palettes.
+- Textile designs.
+- Lookbooks.
+- Product catalogs.
+- Brand kits.
+- Technical specification sheets.
+- Sewing pattern files.
+- Production plans.
+- Marketing assets.
+
+Support formats such as:
+
+- PNG.
+- JPG.
+- PDF.
+- SVG where supported.
+- ZIP packages.
+- Other appropriate technical formats.
+
+Include export settings, resolution options, and clear file naming.
+
+Clearly distinguish presentation artwork from manufacturing-ready technical files.
+
+---
+
+# 47. TESTING AND QUALITY ASSURANCE
+
+Create a proper testing strategy.
+
+### Frontend testing
+
+- Navigation.
+- Forms.
+- Responsive layouts.
+- Design editor.
+- Uploads.
+- Dashboard.
+- Checkout UI.
+- Accessibility.
+
+### Backend testing
+
+- Authentication.
+- Authorization.
+- Database operations.
+- API validation.
+- AI job processing.
+- Credit calculations.
+- Payments.
+- Webhooks.
+- File access permissions.
+
+### End-to-end testing
+
+Test these complete user journeys:
+
+1. User registers.
+2. User verifies their account.
+3. User selects a subscription.
+4. User creates a fashion project.
+5. User generates a design.
+6. User saves the result.
+7. User edits the design.
+8. User creates a collection.
+9. User exports a lookbook.
+10. User views their billing history.
+
+Also test failure scenarios, expired sessions, insufficient credits, invalid uploads, provider downtime, duplicate payment webhooks, and failed generation jobs.
+
+---
+
+# 48. DEPLOYMENT AND ENVIRONMENT CONFIGURATION
+
+Prepare:
+
+- Development environment.
+- Staging environment.
+- Production environment.
+- Environment variable configuration.
+- Database migrations.
+- Seed data.
+- Docker configuration.
+- CI/CD workflow.
+- Automated tests.
+- Production build.
+- Domain configuration.
+- HTTPS.
+- Backup strategy.
+- Monitoring.
+
+Use environment variables for all secrets and credentials.
+
+Create a documented `.env.example` file without real secrets.
+
+Provide deployment instructions and a production readiness checklist.
+
+---
+
+# 49. REQUIRED APPLICATION BEHAVIOR
+
+These requirements are mandatory.
+
+1. Every visible button must perform its intended action.
+2. Every navigation item must lead to a working page.
+3. Every form must validate and submit correctly.
+4. Users must be able to save and retrieve their projects.
+5. User data must persist in the database.
+6. Users must only access projects they are authorized to access.
+7. AI generation must connect to real configured providers.
+8. AI jobs must show pending, processing, completed, or failed status.
+9. Credit balances must be calculated and recorded on the backend.
+10. Payments must be verified through trusted provider webhooks.
+11. Generated files must be stored and downloadable.
+12. The admin dashboard must use server-side permissions.
+13. The interface must be responsive on all supported devices.
+14. Empty states and errors must be handled professionally.
+15. No fake statistics, fake payment confirmations, fake AI results, or fake integrations.
+16. Never expose API keys or privileged database credentials in frontend code.
+17. Clearly identify features that require additional provider configuration.
+18. Do not mark a feature as complete until its actual workflow has been implemented and tested.
+
+---
+
+# 50. GOOGLE AI STUDIO IMPLEMENTATION INSTRUCTIONS
+
+Build this project in Google AI Studio as a real application, not just a design concept.
+
+### First: Project foundation
+
+Create:
+
+- Complete application architecture.
+- Folder structure.
+- Design system.
+- Homepage.
+- Navigation.
+- Authentication.
+- Database schema.
+- Backend foundation.
+- Environment configuration.
+
+### Second: Core application
+
+Build:
+
+- User dashboard.
+- Project management.
+- Fashion collection generator.
+- Clothing designer.
+- Sketch generator.
+- Textile studio.
+- Fabric recommendation engine.
+- Color studio.
+- File upload and storage.
+
+### Third: Advanced AI features
+
+Build and connect:
+
+- AI model generator.
+- Virtual try-on.
+- Fashion photography.
+- Lookbook creator.
+- Branding studio.
+- Fashion show creator.
+- Video generation.
+- Personal stylist.
+- Trend analyzer.
+- Production planner.
+- Sustainability advisor.
+
+### Fourth: Commercial features
+
+Build:
+
+- Subscriptions.
+- AI credits.
+- Payment integrations.
+- Marketplace.
+- E-commerce builder.
+- Community.
+- Team collaboration.
+- Notifications.
+- Customer support.
+
+### Fifth: Administration and launch
+
+Build:
+
+- Admin dashboard.
+- Analytics.
+- Security controls.
+- Monitoring.
+- Automated testing.
+- Deployment configuration.
+- Production documentation.
+
+Work in manageable phases. Do not attempt to generate an enormous application in one unverified step.
+
+After each phase:
+
+1. Inspect the existing code.
+2. Preserve working functionality.
+3. Fix build errors.
+4. Run tests.
+5. Verify database operations.
+6. Verify API connections.
+7. Check responsive layouts.
+8. Continue to the next phase.
+
+Do not replace working files with incomplete placeholders.
+
+If a feature is too large to complete in one step, implement its backend contract, user interface, data model, and integration plan, then finish and test the workflow before moving on.
+
+---
+
+# 51. FINAL PRODUCT REQUIREMENTS
+
+The finished Fashion Verse AI platform must feel like a premium international fashion technology company.
+
+It must provide an integrated experience where users can:
+
+- Turn text prompts into fashion concepts.
+- Design professional garments.
+- Create entire fashion collections.
+- Generate sketches and technical documents.
+- Explore fabrics and textile patterns.
+- Create virtual models.
+- Visualize clothing through virtual try-on.
+- Generate fashion photography.
+- Build lookbooks and catalogs.
+- Create fashion brands.
+- Produce fashion marketing content.
+- Plan fashion manufacturing.
+- Analyze market trends.
+- Build fashion storefronts.
+- Collaborate with teams.
+- Sell and share fashion assets.
+- Manage subscriptions and AI credits.
+
+The final goal is to transform Fashion Verse AI into a real commercial AI fashion studio—not a static website, not a collection of disconnected demos, and not a fake AI generator.
+
+Build the application with a polished user experience, reliable backend, secure database, real AI integrations, scalable architecture, and clear deployment instructions.
+
+**FINAL INSTRUCTION: Prioritize a working, tested, end-to-end application over the appearance of having many unfinished features.**

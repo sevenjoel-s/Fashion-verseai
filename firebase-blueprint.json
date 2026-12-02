@@ -1,0 +1,582 @@
+{
+  "entities": {
+    "UserPublicProfile": {
+      "title": "UserPublicProfile",
+      "description": "Public designer profile with no PII",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "studioName": { "type": "string", "maxLength": 100 },
+        "bio": { "type": "string", "maxLength": 500 },
+        "avatarUrl": { "type": "string", "maxLength": 500 },
+        "role": { "type": "string", "enum": ["creator", "designer", "studio"] },
+        "planTier": { "type": "string", "enum": ["free", "starter", "professional", "fashion_studio", "enterprise"] },
+        "isVerified": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "role", "planTier", "isVerified", "createdAt", "updatedAt"]
+    },
+    "UserPrivateInfo": {
+      "title": "UserPrivateInfo",
+      "description": "Private user account, PII, credit balance, and preferences",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "maxLength": 254 },
+        "creditsBalance": { "type": "number" },
+        "creditsMonthlyAllowance": { "type": "number" },
+        "subscriptionStatus": { "type": "string", "enum": ["active", "trialing", "canceled", "past_due", "free"] },
+        "billingCycle": { "type": "string", "enum": ["monthly", "annual"] },
+        "measurementUnit": { "type": "string", "enum": ["cm", "in"] },
+        "currency": { "type": "string", "enum": ["USD", "EUR", "GBP"] },
+        "language": { "type": "string", "enum": ["en", "fr", "it", "es"] },
+        "photoConsentAccepted": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "creditsBalance", "creditsMonthlyAllowance", "subscriptionStatus", "billingCycle", "measurementUnit", "currency", "language", "photoConsentAccepted", "createdAt", "updatedAt"]
+    },
+    "FashionCollection": {
+      "title": "FashionCollection",
+      "description": "AI-generated and curated fashion collection",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "teamId": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "description": { "type": "string", "maxLength": 2000 },
+        "theme": { "type": "string", "maxLength": 120 },
+        "targetAudience": { "type": "string", "maxLength": 160 },
+        "category": { "type": "string", "maxLength": 80 },
+        "genderDirection": { "type": "string", "maxLength": 60 },
+        "season": { "type": "string", "maxLength": 60 },
+        "targetMarket": { "type": "string", "maxLength": 120 },
+        "budgetRange": { "type": "string", "maxLength": 80 },
+        "visualStyle": { "type": "string", "maxLength": 120 },
+        "creativeConcept": { "type": "string", "maxLength": 3000 },
+        "fashionStory": { "type": "string", "maxLength": 3000 },
+        "colorPalette": { "type": "array" },
+        "fabricPreferences": { "type": "array" },
+        "itemsSummary": { "type": "array" },
+        "visibility": { "type": "string", "enum": ["private", "public"] },
+        "status": { "type": "string", "enum": ["draft", "active", "archived"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "name", "category", "season", "visibility", "status", "createdAt", "updatedAt"]
+    },
+    "FashionDesign": {
+      "title": "FashionDesign",
+      "description": "Individual garment design, technical flat, or fashion sketch",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "collectionId": { "type": "string", "maxLength": 128 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "garmentType": { "type": "string", "maxLength": 80 },
+        "category": { "type": "string", "maxLength": 80 },
+        "silhouette": { "type": "string", "maxLength": 80 },
+        "fit": { "type": "string", "maxLength": 80 },
+        "neckline": { "type": "string", "maxLength": 80 },
+        "sleeveStyle": { "type": "string", "maxLength": 80 },
+        "length": { "type": "string", "maxLength": 80 },
+        "fabric": { "type": "string", "maxLength": 120 },
+        "texture": { "type": "string", "maxLength": 120 },
+        "printStyle": { "type": "string", "maxLength": 120 },
+        "embroidery": { "type": "string", "maxLength": 160 },
+        "details": { "type": "string", "maxLength": 1000 },
+        "prompt": { "type": "string", "maxLength": 2000 },
+        "colors": { "type": "array" },
+        "svgMarkup": { "type": "string", "maxLength": 180000 },
+        "sketchSvg": { "type": "string", "maxLength": 180000 },
+        "constructionNotes": { "type": "string", "maxLength": 3000 },
+        "visibility": { "type": "string", "enum": ["private", "public"] },
+        "version": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "garmentType", "category", "visibility", "version", "createdAt", "updatedAt"]
+    },
+    "SewingPattern": {
+      "title": "SewingPattern",
+      "description": "Calibrated sewing pattern geometry, measurements, grading, and BOM",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "designId": { "type": "string", "maxLength": 128 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "garmentType": { "type": "string", "maxLength": 80 },
+        "baseSize": { "type": "string", "enum": ["XXS", "XS", "S", "M", "L", "XL", "XXL", "CUSTOM"] },
+        "seamAllowanceMm": { "type": "number" },
+        "fabricWidthCm": { "type": "number" },
+        "estimatedConsumptionM": { "type": "number" },
+        "measurements": { "type": "object" },
+        "patternPieces": { "type": "array" },
+        "bomItems": { "type": "array" },
+        "stitchingSteps": { "type": "array" },
+        "gradingSummary": { "type": "string", "maxLength": 2000 },
+        "disclaimerAccepted": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "garmentType", "baseSize", "seamAllowanceMm", "disclaimerAccepted", "createdAt", "updatedAt"]
+    },
+    "TextileDesign": {
+      "title": "TextileDesign",
+      "description": "Repeatable seamless textile pattern and fabric engineering profile",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "patternType": { "type": "string", "maxLength": 80 },
+        "repeatMode": { "type": "string", "enum": ["grid", "half_drop", "brick", "mirror"] },
+        "scale": { "type": "number" },
+        "spacing": { "type": "number" },
+        "colors": { "type": "array" },
+        "tileSvg": { "type": "string", "maxLength": 120000 },
+        "fabricSummary": { "type": "string", "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "patternType", "repeatMode", "scale", "spacing", "createdAt", "updatedAt"]
+    },
+    "ColorPalette": {
+      "title": "ColorPalette",
+      "description": "Saved HEX/RGB/HSL color palette",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "season": { "type": "string", "maxLength": 60 },
+        "harmonyType": { "type": "string", "maxLength": 60 },
+        "swatches": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "name", "swatches", "createdAt", "updatedAt"]
+    },
+    "VirtualModel": {
+      "title": "VirtualModel",
+      "description": "Inclusive adult-only virtual fashion model configuration",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "ageBracket": { "type": "string", "enum": ["adult_18_plus"] },
+        "presentation": { "type": "string", "maxLength": 80 },
+        "bodyProportions": { "type": "string", "maxLength": 80 },
+        "skinTone": { "type": "string", "maxLength": 60 },
+        "hairstyle": { "type": "string", "maxLength": 120 },
+        "makeupStyle": { "type": "string", "maxLength": 120 },
+        "pose": { "type": "string", "maxLength": 80 },
+        "lighting": { "type": "string", "maxLength": 80 },
+        "avatarSvg": { "type": "string", "maxLength": 120000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "name", "ageBracket", "presentation", "pose", "createdAt", "updatedAt"]
+    },
+    "TryOnSession": {
+      "title": "TryOnSession",
+      "description": "Visual try-on session with consent and disclaimer tracking",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "modelId": { "type": "string", "maxLength": 128 },
+        "designId": { "type": "string", "maxLength": 128 },
+        "modelUploadId": { "type": "string", "maxLength": 128 },
+        "garmentUploadId": { "type": "string", "maxLength": 128 },
+        "background": { "type": "string", "maxLength": 80 },
+        "lighting": { "type": "string", "maxLength": 80 },
+        "stylingAnalysis": { "type": "string", "maxLength": 3000 },
+        "previewSvg": { "type": "string", "maxLength": 120000 },
+        "consentConfirmed": { "type": "boolean" },
+        "disclaimerAcknowledged": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "consentConfirmed", "disclaimerAcknowledged", "createdAt", "updatedAt"]
+    },
+    "Lookbook": {
+      "title": "Lookbook",
+      "description": "Editable fashion lookbook and catalog",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "collectionId": { "type": "string", "maxLength": 128 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "subtitle": { "type": "string", "maxLength": 240 },
+        "brandName": { "type": "string", "maxLength": 100 },
+        "coverTemplate": { "type": "string", "maxLength": 60 },
+        "typography": { "type": "string", "maxLength": 60 },
+        "pages": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "brandName", "coverTemplate", "pages", "createdAt", "updatedAt"]
+    },
+    "BrandKit": {
+      "title": "BrandKit",
+      "description": "Fashion brand identity kit",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "brandName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "tagline": { "type": "string", "maxLength": 200 },
+        "story": { "type": "string", "maxLength": 3000 },
+        "typography": { "type": "string", "maxLength": 120 },
+        "colors": { "type": "array" },
+        "logoSvg": { "type": "string", "maxLength": 100000 },
+        "packagingNotes": { "type": "string", "maxLength": 2000 },
+        "trademarkDisclaimerAck": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "brandName", "trademarkDisclaimerAck", "createdAt", "updatedAt"]
+    },
+    "ProductionPlan": {
+      "title": "ProductionPlan",
+      "description": "Manufacturing cost estimate, timeline, sustainability assumptions, and listing draft",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "quantity": { "type": "number" },
+        "unitCostEstimate": { "type": "number" },
+        "currency": { "type": "string", "enum": ["USD", "EUR", "GBP"] },
+        "timelineWeeks": { "type": "number" },
+        "bomRows": { "type": "array" },
+        "qcChecklist": { "type": "array" },
+        "sustainabilityNotes": { "type": "string", "maxLength": 2500 },
+        "carbonAssumptions": { "type": "string", "maxLength": 1500 },
+        "supplierVerified": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "quantity", "unitCostEstimate", "currency", "supplierVerified", "createdAt", "updatedAt"]
+    },
+    "AiJob": {
+      "title": "AiJob",
+      "description": "AI generation job execution record",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "tool": { "type": "string", "maxLength": 80 },
+        "model": { "type": "string", "maxLength": 80 },
+        "provider": { "type": "string", "maxLength": 60 },
+        "status": { "type": "string", "enum": ["pending", "processing", "completed", "failed"] },
+        "prompt": { "type": "string", "maxLength": 2000 },
+        "creditCost": { "type": "number" },
+        "latencyMs": { "type": "number" },
+        "errorMessage": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "tool", "model", "provider", "status", "creditCost", "createdAt", "updatedAt"]
+    },
+    "CreditTransaction": {
+      "title": "CreditTransaction",
+      "description": "AI credit ledger transaction",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "type": { "type": "string", "enum": ["debit", "allocation", "refund", "admin_adjustment"] },
+        "amount": { "type": "number" },
+        "balanceAfter": { "type": "number" },
+        "description": { "type": "string", "maxLength": 240 },
+        "jobId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "type", "amount", "balanceAfter", "description", "createdAt"]
+    },
+    "MarketplaceItem": {
+      "title": "MarketplaceItem",
+      "description": "Public fashion template or asset listed on the marketplace",
+      "type": "object",
+      "properties": {
+        "sellerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sellerName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "description": { "type": "string", "maxLength": 1500 },
+        "itemType": { "type": "string", "maxLength": 60 },
+        "category": { "type": "string", "maxLength": 60 },
+        "priceCents": { "type": "number" },
+        "currency": { "type": "string", "enum": ["USD", "EUR", "GBP"] },
+        "licenseType": { "type": "string", "enum": ["personal", "commercial", "extended"] },
+        "previewSvg": { "type": "string", "maxLength": 120000 },
+        "downloadCount": { "type": "number" },
+        "status": { "type": "string", "enum": ["active", "paused", "removed"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["sellerId", "sellerName", "title", "itemType", "category", "priceCents", "currency", "licenseType", "downloadCount", "status", "createdAt", "updatedAt"]
+    },
+    "MarketplacePurchase": {
+      "title": "MarketplacePurchase",
+      "description": "Marketplace entitlement or purchase record",
+      "type": "object",
+      "properties": {
+        "buyerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "itemId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sellerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "title": { "type": "string", "maxLength": 140 },
+        "priceCents": { "type": "number" },
+        "status": { "type": "string", "enum": ["completed", "refunded", "free_claim"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["buyerId", "itemId", "sellerId", "priceCents", "status", "createdAt"]
+    },
+    "CommunityPost": {
+      "title": "CommunityPost",
+      "description": "Public fashion creator community post",
+      "type": "object",
+      "properties": {
+        "authorId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "authorName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "caption": { "type": "string", "maxLength": 1500 },
+        "category": { "type": "string", "maxLength": 60 },
+        "previewSvg": { "type": "string", "maxLength": 120000 },
+        "likesCount": { "type": "number" },
+        "commentsCount": { "type": "number" },
+        "visibility": { "type": "string", "enum": ["public", "archived"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["authorId", "authorName", "title", "category", "likesCount", "commentsCount", "visibility", "createdAt", "updatedAt"]
+    },
+    "CommunityComment": {
+      "title": "CommunityComment",
+      "description": "Comment on a community post",
+      "type": "object",
+      "properties": {
+        "authorId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "authorName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "postId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "body": { "type": "string", "minLength": 1, "maxLength": 600 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["authorId", "authorName", "postId", "body", "createdAt"]
+    },
+    "CommunityLike": {
+      "title": "CommunityLike",
+      "description": "Atomic like marker for a community post",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "postId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "postId", "createdAt"]
+    },
+    "Team": {
+      "title": "Team",
+      "description": "Collaborative fashion design workspace team",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "description": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "name", "createdAt", "updatedAt"]
+    },
+    "TeamMember": {
+      "title": "TeamMember",
+      "description": "Team membership with RBAC role",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "teamId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "role": { "type": "string", "enum": ["owner", "admin", "designer", "editor", "reviewer", "viewer"] },
+        "status": { "type": "string", "enum": ["active", "invited"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "teamId", "displayName", "role", "status", "createdAt", "updatedAt"]
+    },
+    "SupportTicket": {
+      "title": "SupportTicket",
+      "description": "Customer support ticket",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "subject": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "category": { "type": "string", "enum": ["billing", "account", "safety", "technical", "general"] },
+        "priority": { "type": "string", "enum": ["low", "medium", "high"] },
+        "status": { "type": "string", "enum": ["open", "in_progress", "resolved"] },
+        "messages": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "subject", "category", "priority", "status", "messages", "createdAt", "updatedAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "In-app notification record",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "type": { "type": "string", "maxLength": 40 },
+        "title": { "type": "string", "maxLength": 140 },
+        "body": { "type": "string", "maxLength": 400 },
+        "read": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "type", "title", "body", "read", "createdAt"]
+    },
+    "ContentReport": {
+      "title": "ContentReport",
+      "description": "Moderation report",
+      "type": "object",
+      "properties": {
+        "reporterId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "targetType": { "type": "string", "enum": ["post", "marketplace_item", "comment"] },
+        "targetId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "status": { "type": "string", "enum": ["open", "reviewed", "resolved"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["reporterId", "targetType", "targetId", "reason", "status", "createdAt", "updatedAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Immutable activity and permission audit trail",
+      "type": "object",
+      "properties": {
+        "actorId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "action": { "type": "string", "maxLength": 100 },
+        "targetType": { "type": "string", "maxLength": 60 },
+        "targetId": { "type": "string", "maxLength": 128 },
+        "details": { "type": "string", "maxLength": 400 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["actorId", "action", "targetType", "targetId", "createdAt"]
+    },
+    "PlatformConfig": {
+      "title": "PlatformConfig",
+      "description": "Admin platform feature flags and maintenance settings",
+      "type": "object",
+      "properties": {
+        "maintenanceMode": { "type": "boolean" },
+        "commissionRatePct": { "type": "number" },
+        "flags": { "type": "object" },
+        "updatedBy": { "type": "string", "maxLength": 128 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["maintenanceMode", "commissionRatePct", "flags", "updatedBy", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserPublicProfile" },
+      "description": "Public creator profiles without PII"
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserPrivateInfo" },
+      "description": "Private user PII, credit balances, and settings"
+    },
+    "/collections/{collectionId}": {
+      "schema": { "$ref": "#/entities/FashionCollection" },
+      "description": "User fashion collections"
+    },
+    "/designs/{designId}": {
+      "schema": { "$ref": "#/entities/FashionDesign" },
+      "description": "Garment designs and sketches"
+    },
+    "/patterns/{patternId}": {
+      "schema": { "$ref": "#/entities/SewingPattern" },
+      "description": "Sewing patterns and technical specs"
+    },
+    "/textiles/{textileId}": {
+      "schema": { "$ref": "#/entities/TextileDesign" },
+      "description": "Seamless repeat textile patterns"
+    },
+    "/colorPalettes/{paletteId}": {
+      "schema": { "$ref": "#/entities/ColorPalette" },
+      "description": "Saved color palettes"
+    },
+    "/virtualModels/{modelId}": {
+      "schema": { "$ref": "#/entities/VirtualModel" },
+      "description": "Adult virtual model presets"
+    },
+    "/tryOnSessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/TryOnSession" },
+      "description": "Virtual try-on sessions with consent"
+    },
+    "/lookbooks/{lookbookId}": {
+      "schema": { "$ref": "#/entities/Lookbook" },
+      "description": "Lookbooks and catalogs"
+    },
+    "/brandKits/{kitId}": {
+      "schema": { "$ref": "#/entities/BrandKit" },
+      "description": "Brand identity kits"
+    },
+    "/productionPlans/{planId}": {
+      "schema": { "$ref": "#/entities/ProductionPlan" },
+      "description": "Production plans and sustainability notes"
+    },
+    "/aiJobs/{jobId}": {
+      "schema": { "$ref": "#/entities/AiJob" },
+      "description": "AI generation job history"
+    },
+    "/creditTransactions/{txId}": {
+      "schema": { "$ref": "#/entities/CreditTransaction" },
+      "description": "AI credit ledger entries"
+    },
+    "/marketplaceItems/{itemId}": {
+      "schema": { "$ref": "#/entities/MarketplaceItem" },
+      "description": "Public marketplace listings"
+    },
+    "/marketplacePurchases/{purchaseId}": {
+      "schema": { "$ref": "#/entities/MarketplacePurchase" },
+      "description": "Marketplace purchases and entitlements"
+    },
+    "/communityPosts/{postId}": {
+      "schema": { "$ref": "#/entities/CommunityPost" },
+      "description": "Public community showcase posts"
+    },
+    "/communityPosts/{postId}/comments/{commentId}": {
+      "schema": { "$ref": "#/entities/CommunityComment" },
+      "description": "Comments on community posts"
+    },
+    "/communityPosts/{postId}/likes/{userId}": {
+      "schema": { "$ref": "#/entities/CommunityLike" },
+      "description": "Likes on community posts"
+    },
+    "/teams/{teamId}": {
+      "schema": { "$ref": "#/entities/Team" },
+      "description": "Collaborative design teams"
+    },
+    "/teams/{teamId}/members/{memberUid}": {
+      "schema": { "$ref": "#/entities/TeamMember" },
+      "description": "Team member RBAC records"
+    },
+    "/supportTickets/{ticketId}": {
+      "schema": { "$ref": "#/entities/SupportTicket" },
+      "description": "Customer support tickets"
+    },
+    "/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/Notification" },
+      "description": "User notifications"
+    },
+    "/reports/{reportId}": {
+      "schema": { "$ref": "#/entities/ContentReport" },
+      "description": "Moderation reports"
+    },
+    "/auditLogs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Immutable audit logs"
+    },
+    "/platformConfig/{configId}": {
+      "schema": { "$ref": "#/entities/PlatformConfig" },
+      "description": "Platform flags and maintenance settings"
+    }
+  }
+}
